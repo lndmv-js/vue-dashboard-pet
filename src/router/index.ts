@@ -4,18 +4,18 @@ import UsersView from '@/views/UsersView.vue'
 const routes = [
   {
     path: '/',
-    redirect: '/users'
+    redirect: '/users',
   },
   {
     path: '/users',
     name: 'users',
-    component: UsersView
-  }
+    component: UsersView,
+  },
 ]
 
 const router = createRouter({
   history: createWebHistory(),
-  routes
+  routes,
 })
 
 export default router

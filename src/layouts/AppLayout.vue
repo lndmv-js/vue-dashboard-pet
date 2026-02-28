@@ -16,7 +16,7 @@ const menuItems = [
       <div class="p-6">
         <h1 class="text-2xl font-bold text-slate-800">Dashboard</h1>
       </div>
-      
+
       <nav class="mt-6">
         <RouterLink
           v-for="item in menuItems"

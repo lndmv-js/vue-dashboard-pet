@@ -16,9 +16,9 @@ onMounted(async () => {
 <template>
   <div>
     <h1 class="text-2xl font-bold text-slate-800 mb-6">Users</h1>
-    
+
     <p v-if="loading" class="text-slate-500">Загрузка...</p>
-    
+
     <div v-else class="bg-white rounded-lg shadow overflow-hidden">
       <table class="w-full">
         <thead class="bg-slate-50 border-b border-slate-200">
@@ -33,11 +33,7 @@ onMounted(async () => {
           <tr v-for="user in users" :key="user.id" class="hover:bg-slate-50 transition-colors">
             <td class="px-6 py-4">
               <div class="flex items-center gap-3">
-                <img 
-                  :src="user.image" 
-                  :alt="user.firstName"
-                  class="w-10 h-10 rounded-full"
-                />
+                <img :src="user.image" :alt="user.firstName" class="w-10 h-10 rounded-full" />
                 <div>
                   <p class="font-medium text-slate-800">{{ user.firstName }} {{ user.lastName }}</p>
                   <p class="text-sm text-slate-500">{{ user.age }} лет</p>
