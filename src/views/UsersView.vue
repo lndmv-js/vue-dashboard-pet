@@ -58,7 +58,10 @@ onMounted(() => {
                 <th
                   v-for="column in tableConfig.columns"
                   :key="column.title"
-                  :class="['text-left px-6 py-3 text-sm font-semibold text-slate-600', column.width]"
+                  :class="[
+                    'text-left px-6 py-3 text-sm font-semibold text-slate-600',
+                    column.width,
+                  ]"
                 >
                   <div class="h-5">{{ column.title }}</div>
                 </th>
@@ -68,11 +71,7 @@ onMounted(() => {
               <tr v-for="user in users" :key="user.id" class="hover:bg-slate-50 transition-colors">
                 <td class="px-6 py-4">
                   <div class="flex items-center gap-3">
-                    <img
-                      :src="user.image"
-                      :alt="user.firstName"
-                      class="w-10 h-10 rounded-full"
-                    />
+                    <img :src="user.image" :alt="user.firstName" class="w-10 h-10 rounded-full" />
                     <div>
                       <p class="font-medium text-slate-800">
                         {{ user.firstName }} {{ user.lastName }}
@@ -94,14 +93,13 @@ onMounted(() => {
       </div>
     </template>
 
-		<!-- Pagination -->
-		<Pagination
-			:current-page="currentPage"
-			:total="total"
-			:per-page="limit"
-			@update:current-page="goToPage"
-			v-if="total > 0"
-		/>
-		
+    <!-- Pagination -->
+    <Pagination
+      :current-page="currentPage"
+      :total="total"
+      :per-page="limit"
+      @update:current-page="goToPage"
+      v-if="total > 0"
+    />
   </div>
 </template>

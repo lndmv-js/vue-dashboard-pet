@@ -1,5 +1,6 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import UsersView from '@/views/UsersView.vue'
+import PostsView from '@/views/PostsView.vue'
 
 const routes = [
   {
@@ -10,6 +11,11 @@ const routes = [
     path: '/users',
     name: 'users',
     component: UsersView,
+  },
+  {
+    path: '/posts',
+    name: 'posts',
+    component: PostsView,
   },
 ]
 

@@ -22,9 +22,9 @@ defineProps<{
               :key="index"
               :class="['text-left px-6 py-3', col.width]"
             >
-							<div class="h-5 flex items-center">
-              	<div class="h-4 bg-slate-200 rounded w-12"></div>
-							</div>
+              <div class="h-5 flex items-center">
+                <div class="h-4 bg-slate-200 rounded w-12"></div>
+              </div>
             </th>
           </tr>
         </thead>
